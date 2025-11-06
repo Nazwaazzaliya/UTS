@@ -1,11 +1,11 @@
 // Parent Class
 class Karyawan {
-    constructor(nama, gaji) {
+    constructor(nama, gaji) { //property
         this.nama = nama;
         this.gaji = gaji;
     }
 
-    calculateBonus() {
+    calculateBonus() { //method
         return 0;
     }
 }
@@ -25,7 +25,7 @@ class KaryawanKontrak extends Karyawan {
 }
 
 //Untuk membuat objek
-const budi = new KaryawanTetap("Budi", 8000000);
+const budi = new KaryawanTetap("Budi", 8000000); //object
 const sita = new KaryawanKontrak("Sita", 6000000);
 
 //Untuk hitung dan menampilkan bonus
@@ -34,5 +34,3 @@ console.log("Bonus Sita:", sita.calculateBonus());
 
 const total = budi.calculateBonus() + sita.calculateBonus();
 console.log("Total Bonus", total);
-
-
